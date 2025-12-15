@@ -1,0 +1,31 @@
+.user-dashboard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+}
+
+.user-dashboard ul {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-dashboard li {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.check-icon {
+  margin-left: 15px;
+}
+
+.user-dashboard button {
+  margin-left: 10px;
+  background-color: grey;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}

@@ -1,0 +1,17 @@
+.todos {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  padding: 10px;
+}
+
+button {
+  background-color: rgb(238, 100, 128);
+  color: #fff;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 5px;
+  font-size: 15px;
+}
